@@ -1,0 +1,7 @@
+matplotlib
+pandas
+numpy
+streamlit
+plotly-express
+folium
+watchdog
